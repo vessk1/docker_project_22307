@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Docker Project</title></head>
+<body>
+<h1>Frontend</h1>
+<p id="msg">Loading...</p>
+<script>
+fetch('/api')
+  .then(r => r.json())
+  .then(d => document.getElementById('msg').innerText = d.message);
+</script>
+</body>
+</html>
